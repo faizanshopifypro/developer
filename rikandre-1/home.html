@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rikandre Media | Photographer in Aruba</title>
+<meta name="description" content="Professional Aruba photographer for natural, emotional beach photos: families, couples, proposals and destination weddings.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1316;--bg2:#141c20;--sand:#f3e7d3;--sun:#f0b35a;--flame:#ee6a3c;--mute:#a9b0ad;--line:#ffffff24;
+--d:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;--b:'Instrument Sans',system-ui,sans-serif;--pad:clamp(20px,5vw,80px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--sand);font:400 clamp(16px,.9vw + 12px,18px)/1.65 var(--b);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--d);margin:0;line-height:1;letter-spacing:-.03em}
+p{margin:0 0 1em;max-width:60ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.ph{background:linear-gradient(135deg,#27414a,#8a4a54 60%,#e08a4a);overflow:hidden;position:relative}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wrap{padding-inline:var(--pad);max-width:1500px;margin-inline:auto}
+section{padding-block:clamp(70px,10vw,140px)}
+.btn{display:inline-block;padding:.95em 1.7em;border-radius:999px;background:var(--sun);color:#10181b;font:700 .98rem var(--b);text-decoration:none;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--sand);box-shadow:inset 0 0 0 1.5px #f3e7d388}.btn.o:hover{background:#ffffff1f}
+.tag{font-weight:600;color:var(--sun);margin-bottom:18px;display:block;font-size:.95rem}
+h2{font-size:clamp(2.3rem,6vw,5.4rem);font-weight:800}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:30;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px var(--pad);background:linear-gradient(#0d1316cc,#0d131600)}
+nav .l{display:flex;gap:30px}nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav .logo{font:800 1.5rem var(--d);letter-spacing:-.04em}
+nav .r{justify-self:end}
+nav .l a:hover{color:var(--sun)}
+@media(max-width:800px){nav{grid-template-columns:auto auto}nav .l{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;display:flex;align-items:flex-end;padding:0 var(--pad) clamp(40px,8vh,90px)}
+.slides,.slides .s{position:absolute;inset:0}
+.slides .s{opacity:0;transition:opacity 1.6s ease}.slides .s.on{opacity:1}
+.slides .s img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 9s linear}
+.slides .s.on img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d131655 0,#0d131600 35%,#0d1316ee 100%)}
+.hero .in{position:relative;z-index:2;width:100%;max-width:1500px;margin:auto}
+.hero small{font-weight:600;color:var(--sun);display:block;margin-bottom:14px}
+.hero h1{font-size:clamp(3.4rem,12vw,11.5rem);font-weight:800;max-width:10ch}
+.hero .row{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-top:28px}
+.hero .row p{font-size:clamp(1.05rem,1.5vw,1.4rem);margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:var(--bg2)}
+.mq div{display:flex;gap:56px;width:max-content;animation:m 38s linear infinite;font:700 clamp(1.3rem,2.6vw,2.2rem) var(--d);letter-spacing:-.02em}
+.mq span{display:flex;gap:56px;align-items:center;white-space:nowrap}
+.mq span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--flame)}
+@keyframes m{to{transform:translateX(-50%)}}
+
+/* work */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end;margin-bottom:clamp(32px,5vw,60px)}
+.head p{color:var(--mute);margin:0;max-width:38ch}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,19vw,290px);gap:clamp(8px,1.2vw,16px)}
+.mosaic .ph{border-radius:20px}
+.mosaic .a{grid-column:span 2;grid-row:span 2}.mosaic .b{grid-row:span 2}.mosaic .c{grid-column:span 2}
+.more{margin-top:32px}
+
+/* about */
+.about{background:var(--bg2)}
+.about .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,7vw,110px);align-items:center}
+.about .ph{aspect-ratio:4/5;border-radius:28px}
+.about h2{margin-bottom:26px}
+.stats{display:flex;gap:clamp(24px,5vw,60px);margin:32px 0;flex-wrap:wrap}
+.stats b{display:block;font:800 clamp(2rem,4vw,3.4rem) var(--d);color:var(--sun);letter-spacing:-.03em}
+.stats span{color:var(--mute);font-size:.92rem}
+.about q{display:block;border-left:3px solid var(--flame);padding-left:20px;font:600 clamp(1.1rem,1.6vw,1.4rem)/1.4 var(--d);quotes:none;max-width:48ch}
+.about cite{display:block;margin-top:10px;font:400 .92rem var(--b);color:var(--mute)}
+
+/* services tabs */
+.tabs{display:flex;gap:10px;margin-bottom:32px;flex-wrap:wrap}
+.tabs button{font:600 1rem var(--b);padding:.8em 1.5em;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--sand);cursor:pointer;transition:.2s}
+.tabs button[aria-selected="true"]{background:var(--sand);color:#10181b;border-color:var(--sand)}
+.pane{display:none;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.pane.on{display:grid}
+.pane .ph{aspect-ratio:4/3;border-radius:28px}
+.pane h3{font-size:clamp(2rem,4vw,3.6rem);margin-bottom:18px}
+.pane .price{margin:22px 0;padding:16px 0;border-block:1px solid var(--line);font-weight:600;color:var(--sun)}
+.vid{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);align-items:center;background:var(--bg2);border-radius:28px;overflow:hidden}
+.vid .ph{min-height:300px;height:100%}.vid div.t{padding:clamp(24px,4vw,56px)}
+.vid h3{font-size:clamp(1.7rem,3vw,2.6rem);margin-bottom:14px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.steps div{padding:28px 24px 8px 0;border-right:1px solid var(--line);padding-left:24px}
+.steps div:first-child{padding-left:0}.steps div:last-child{border:0}
+.steps b{font:800 3.2rem var(--d);color:var(--flame);display:block;margin-bottom:18px;letter-spacing:-.04em}
+.steps h3{font-size:1.5rem;margin-bottom:12px}.steps p{color:var(--mute);font-size:.98rem}
+
+/* why */
+.why{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px)}
+.card .ph{aspect-ratio:4/5;border-radius:24px;margin-bottom:20px}
+.card h3{font-size:1.7rem;margin-bottom:10px}.card p{color:var(--mute);font-size:.98rem}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px)}
+blockquote{margin:0;padding:clamp(24px,3vw,38px);border:1px solid var(--line);border-radius:24px;display:flex;flex-direction:column;gap:24px;justify-content:space-between;font:600 clamp(1.1rem,1.5vw,1.35rem)/1.4 var(--d);letter-spacing:-.01em}
+blockquote cite{font:400 .92rem var(--b);color:var(--mute);font-style:normal}
+
+/* faq */
+.faq{max-width:960px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 0;font:700 clamp(1.15rem,2vw,1.6rem)/1.2 var(--d);display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.8em;line-height:.8;color:var(--sun);transition:.25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding-bottom:24px;margin:0}
+
+/* cta */
+.book{position:relative;isolation:isolate;overflow:hidden}
+.book>.ph{position:absolute;inset:0;z-index:-2}
+.book::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d1316f2 35%,#0d131688)}
+.book .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,100px);align-items:start}
+.book h2{font-size:clamp(2.6rem,7vw,6.4rem);margin-bottom:24px}
+.book .m a{display:block;font:700 clamp(1.1rem,1.7vw,1.5rem) var(--d);margin-bottom:6px;text-decoration:none}
+.book .m a:hover{color:var(--sun)}
+form{display:grid;gap:14px;background:#141c20ee;border:1px solid var(--line);padding:clamp(22px,3vw,38px);border-radius:28px}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;padding:.8em 1em;border:1px solid var(--line);border-radius:14px;background:#0d1316;color:var(--sand)}
+textarea{min-height:100px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{justify-self:start}
+
+footer{border-top:1px solid var(--line);padding:56px var(--pad) 32px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;max-width:1500px;margin:auto}
+footer h4{margin:0 0 12px;font:700 1rem var(--d);color:var(--sun)}
+footer a{display:block;text-decoration:none;color:var(--mute);margin-bottom:6px;font-size:.95rem}footer a:hover{color:var(--sand)}
+footer .logo{font:800 2rem var(--d);letter-spacing:-.04em}
+footer .c{max-width:1500px;margin:40px auto 0;color:var(--mute);font-size:.88rem}
+
+@media(max-width:900px){
+.about .g,.pane.on,.vid,.book .g{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}.steps div{border-right:0;padding-left:0;border-bottom:1px solid var(--line);padding-bottom:24px}
+.cards,.rev{grid-template-columns:1fr}.mosaic{grid-template-columns:1fr 1fr}.mosaic .a{grid-column:span 2}
+footer .g{grid-template-columns:1fr 1fr}.book::before{background:#0d1316ee}}
+@media(max-width:520px){.two,.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}.slides .s{transition:none}.slides .s img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="l"><a href="#services">Weddings</a><a href="#services">Family &amp; Couples</a><a href="#services">Proposals</a></div>
+  <a class="logo" href="#top">rikandre</a>
+  <div class="r"><a class="btn" href="#book">Inquire</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="slides" id="slides"></div>
+  <div class="in">
+    <small>Local photographer · Aruba</small>
+    <h1>Photoshoot in Aruba</h1>
+    <div class="row">
+      <p>Natural, emotional beach photos. Golden hour, no stiff posing.</p>
+      <div class="cta"><a class="btn" href="#book">Check your date</a><a class="btn o" href="#reviews">Read reviews</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="mq" aria-label="Favorite locations"><div id="mq"></div></div>
+
+<section id="work"><div class="wrap">
+  <div class="head"><h2>Not just how it looked.<br>How it felt.</h2><p>Real moments, beautifully kept: a few show-stopping portraits, and everything else exactly as it happened.</p></div>
+  <div class="mosaic" id="mosaic"></div>
+  <p class="more"><a class="btn o" href="https://www.rikandre.media/aruba-family-photographer">See the full portfolio</a></p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap g">
+  <div class="ph" data-img="58cfaa_4c21f119d78948189afca0b1c3f519ce~mv2.png" data-alt="Rik, Aruba photographer"></div>
+  <div>
+    <span class="tag">Meet your photographer</span>
+    <h2>Hi, I'm Rik.</h2>
+    <p>I'm a local photographer based in Aruba, capturing honest, timeless moments for couples, families and destination weddings.</p>
+    <p>The best photos happen when you're relaxed, present and fully yourself. I guide when needed, step back when it matters, and document the connection you share in a way that feels true to you.</p>
+    <div class="stats"><div><b>1 week</b><span>gallery delivery</span></div><div><b>3</b><span>session styles</span></div><div><b>100%</b><span>local knowledge</span></div></div>
+    <q>Truly amazing to work with. Highly recommend to anyone traveling to Aruba for engagement or wedding pictures.<cite>D'Angelo Tines</cite></q>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head"><h2>What are we shooting?</h2><p>Pick a session. Every one is tailored to your comfort level and vision.</p></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="0">Couples &amp; Family</button>
+    <button role="tab" aria-selected="false" data-t="1">Weddings</button>
+    <button role="tab" aria-selected="false" data-t="2">Proposals</button>
+  </div>
+  <div class="pane on"><div class="ph" data-img="58cfaa_0fb74f3958e0429e85fdba2bf93b526c~mv2.jpg" data-alt="Couples session in Aruba"></div><div>
+    <h3>Couples &amp; Family</h3><p>Relaxed beach sessions for couples, families and anniversaries. We pick a spot that matches your vibe (Eagle Beach, Arashi, Boca Catalina), plan around the best light, and keep it easy even with kids.</p><div class="price">Packages start at 300 USD</div><a class="btn" href="#book">Check your date</a></div></div>
+  <div class="pane"><div class="ph" data-img="58cfaa_9d2f8022075342b9ab13142fb43d8c9a~mv2.jpg" data-alt="Beach wedding in Aruba"></div><div>
+    <h3>Weddings</h3><p>Calm, candid coverage from intimate elopements to full resort weddings. I know the wind, the light and how Aruba behaves at sunset, so the images feel real now and still right in 20 years.</p><div class="price">Packages start at 700 USD</div><a class="btn" href="https://www.arubawedding.photography/">See wedding packages</a></div></div>
+  <div class="pane"><div class="ph" data-img="58cfaa_ea3d0bd6aefb496fae39f5a6a64db604~mv2.jpg" data-alt="Proposal photography in Aruba"></div><div>
+    <h3>Proposals</h3><p>I help you plan the moment, show up early, stay discreet and capture the reaction as it happens. Then we roll straight into a couples session while the adrenaline is still there.</p><div class="price">Packages start at 300 USD</div><a class="btn" href="#book">Plan your proposal</a></div></div>
+  <div class="vid"><div class="ph" data-img="58cfaa_02b2c380c08942d2bf805e11735b7ea8f000.jpg" data-alt="Videography in Aruba"></div><div class="t"><h3>Videography, too</h3><p>Relive the emotion, movement and atmosphere of your day in a cinematic way, for couples, proposals and special moments.</p><a class="btn o" href="#book">Ask about video</a></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Four easy steps</h2><p>The first one is yours: tell me your date.</p></div>
+  <div class="steps">
+    <div><b>1</b><h3>Send your date</h3><p>Fill in the form with your preferred date and the type of shoot.</p></div>
+    <div><b>2</b><h3>Plan together</h3><p>We choose the location and timing around the best light, and sort outfits and props.</p></div>
+    <div><b>3</b><h3>Show up and relax</h3><p>I guide the poses when you want it and step back when you don't.</p></div>
+    <div><b>4</b><h3>Get your gallery</h3><p>A private online gallery within one week, easy to share and download.</p></div>
+  </div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <div class="head"><h2>Why Rikandre Media</h2><p>Every session is tailored to your comfort level and vision.</p></div>
+  <div class="cards">
+    <div class="card"><div class="ph" data-img="nsplsh_0723a2fb24984a16ba77cb2ee04efd2c~mv2.jpg" data-alt="Eagle Beach"></div><h3>I live here</h3><p>I know the best beaches, the light and the wind, and I plan every session around them.</p></div>
+    <div class="card"><div class="ph" data-img="58cfaa_94c770af43004bb4a2f943ecc1f736fa~mv2.jpg" data-alt="Manchebo Beach"></div><h3>No awkward posing</h3><p>I guide you naturally and keep sessions relaxed, fun and stress-free.</p></div>
+    <div class="card"><div class="ph" data-img="58cfaa_7e1aa9243cbf42dc84fbb41853ab3a0c~mv2.jpg" data-alt="Couple at sunset"></div><h3>Golden hour specialist</h3><p>True-to-life edits and warm light that still look right in 20 years.</p></div>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="head"><h2>Kind words</h2></div>
+  <div class="rev">
+    <blockquote>Truly amazing to work with. Highly recommend to anyone traveling to Aruba for engagement or wedding pictures.<cite>D'Angelo Tines</cite></blockquote>
+    <blockquote>We had a wonderful experience with Ricardo! He took our family photos on our Thanksgiving trip. We love the finished photos!<cite>Allison Etzkorn</cite></blockquote>
+    <blockquote>He exceeded all our expectations. We love our photos and everyone who sees them says the same.<cite>Nicki France</cite></blockquote>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+  <h2 style="margin-bottom:36px">Questions? Answers.</h2>
+  <details><summary>What types of sessions do you offer?</summary><p>Family, couples, engagements and proposals across Aruba. For weddings there's a dedicated wedding site with full packages.</p></details>
+  <details><summary>What should we wear?</summary><p>Matching or complementary colors in light, breathable fabrics. Flowy dresses, linen shirts and shorts look great in Aruba's sun and breeze.</p></details>
+  <details><summary>How do we book a session?</summary><p>Send an inquiry through the form below with your preferred date.</p></details>
+  <details><summary>How soon do we get our photos?</summary><p>Your full online gallery arrives within one week. Rush options are available.</p></details>
+  <details><summary>Do you help with posing?</summary><p>Absolutely. I direct you through natural, flattering poses while keeping it relaxed and fun.</p></details>
+  <details><summary>How do you handle windy weather?</summary><p>I pick locations and angles that work with the wind and build it into the posing for dynamic, natural images.</p></details>
+</div></section>
+
+<section class="book" id="book">
+  <div class="ph" data-img="58cfaa_7e1aa9243cbf42dc84fbb41853ab3a0c~mv2.jpg" data-alt=""></div>
+  <div class="wrap g">
+    <div><h2>Join the Aruban family</h2><p>Packages start at 300 USD for couples, family and proposal sessions.</p>
+      <div class="m"><a href="mailto:rikandre.media@gmail.com">rikandre.media@gmail.com</a><a href="tel:+2975634400">+297 563 4400</a></div></div>
+    <form id="f">
+      <label>Name<input name="name" required></label>
+      <div class="two"><label>Email<input name="email" type="email" required></label><label>Preferred date<input name="date" type="date"></label></div>
+      <label>Type of shoot<select name="type"><option>Couples &amp; family</option><option>Proposal</option><option>Wedding</option><option>Videography</option></select></label>
+      <label>Message<textarea name="msg"></textarea></label>
+      <button class="btn" type="submit">Send inquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="g">
+    <div><div class="logo">rikandre</div><p style="color:var(--mute);margin-top:10px">Local photographer and videographer in Aruba.</p></div>
+    <div><h4>Photography</h4><a href="https://www.rikandre.media/aruba-family-photographer">Family &amp; Couples</a><a href="https://www.arubawedding.photography/">Weddings</a><a href="https://www.rikandre.media/proposals-in-aruba">Proposals</a></div>
+    <div><h4>Explore</h4><a href="https://www.rikandre.media/blog">Blog</a><a href="https://www.rikandre.media/post/best-beaches-in-aruba">Best beaches for photos</a></div>
+    <div><h4>Follow</h4><a href="https://www.instagram.com/rikandre_/">Instagram</a><a href="https://www.facebook.com/people/Rikandre/61575280752108/">Facebook</a></div>
+  </div>
+  <div class="c">© 2026 Rikandre Media</div>
+</footer>
+
+<script>
+var W='https://static.wixstatic.com/media/';
+function u(id,w){return W+id+'/v1/fill/w_'+w+',h_'+Math.round(w*.75)+',al_c,q_85/photo.jpg'}
+function img(id,w,alt){var i=new Image();i.src=u(id,w);i.alt=alt||'';i.loading='lazy';i.onerror=function(){i.remove()};return i}
+document.querySelectorAll('[data-img]').forEach(function(e){e.appendChild(img(e.dataset.img,1200,e.dataset.alt))});
+var H=['58cfaa_7e1aa9243cbf42dc84fbb41853ab3a0c~mv2.jpg','58cfaa_9d2f8022075342b9ab13142fb43d8c9a~mv2.jpg','58cfaa_0fb74f3958e0429e85fdba2bf93b526c~mv2.jpg','58cfaa_ea3d0bd6aefb496fae39f5a6a64db604~mv2.jpg'];
+var sl=document.getElementById('slides');
+H.forEach(function(id,i){var d=document.createElement('div');d.className='s ph'+(i?'':' on');d.appendChild(img(id,2000,'Aruba photoshoot'));sl.appendChild(d)});
+var k=0,S=sl.children;setInterval(function(){S[k].classList.remove('on');k=(k+1)%S.length;S[k].classList.add('on')},5500);
+var M=[['58cfaa_9d2f8022075342b9ab13142fb43d8c9a~mv2.jpg','a'],['58cfaa_ea3d0bd6aefb496fae39f5a6a64db604~mv2.jpg','b'],['nsplsh_0723a2fb24984a16ba77cb2ee04efd2c~mv2.jpg',''],['58cfaa_94c770af43004bb4a2f943ecc1f736fa~mv2.jpg',''],['58cfaa_0fb74f3958e0429e85fdba2bf93b526c~mv2.jpg','c'],['58cfaa_7e1aa9243cbf42dc84fbb41853ab3a0c~mv2.jpg','c']];
+var mo=document.getElementById('mosaic');
+M.forEach(function(m){var d=document.createElement('div');d.className='ph '+m[1];d.appendChild(img(m[0],1100,'Aruba photography'));mo.appendChild(d)});
+var L=['Eagle Beach','Arashi Beach','Boca Catalina','Tres Trapi','Aruba sand dunes','Manchebo Beach'];
+var h='';for(var r=0;r<2;r++){h+='<span>'+L.join('</span><span>')+'</span>'}
+document.getElementById('mq').innerHTML=h+h;
+var tb=document.querySelectorAll('.tabs button'),pn=document.querySelectorAll('.pane');
+tb.forEach(function(b){b.onclick=function(){tb.forEach(function(x,i){var on=x===b;x.setAttribute('aria-selected',on);pn[i].classList.toggle('on',on)})}});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(e.target);
+location.href='mailto:rikandre.media@gmail.com?subject='+encodeURIComponent('Photoshoot inquiry')+'&body='+encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nDate: '+d.get('date')+'\nShoot: '+d.get('type')+'\n\n'+d.get('msg'))});
+</script>
+</body>
+</html>
