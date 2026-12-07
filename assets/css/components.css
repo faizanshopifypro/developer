@@ -36,18 +36,21 @@
 }
 
 .section--dark .eyebrow,
-.cta .eyebrow {
+.cta .eyebrow,
+.page-cta .eyebrow {
   color: var(--c-accent-on-dark);
 }
 
 .section--dark .eyebrow::after,
-.cta .eyebrow::after {
+.cta .eyebrow::after,
+.page-cta .eyebrow::after {
   background-color: var(--c-accent-on-dark);
   opacity: 0.6;
 }
 
 .section--dark .eyebrow__num,
-.cta .eyebrow__num {
+.cta .eyebrow__num,
+.page-cta .eyebrow__num {
   color: var(--c-on-dark-muted);
 }
 

@@ -1,20 +1,18 @@
-/* Accessibility audit.
-   Runs axe-core (WCAG 2.0/2.1/2.2 A + AA rulesets) against the page at a
-   desktop and a mobile width, in the default state and with the mobile
-   navigation open, then exercises the form's error state so validation
-   messaging is audited too.
-
+/* Accessibility audit across Home, About, Services and Contact.
    Usage: npm run qa:a11y */
 
 import { chromium } from 'playwright';
 import { AxeBuilder } from '@axe-core/playwright';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { createServer } from './serve.mjs';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = 4398;
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
+const PAGES = [
+  { path: '/', name: 'Home' },
+  { path: '/about.html', name: 'About' },
+  { path: '/services.html', name: 'Services' },
+  { path: '/contact.html', name: 'Contact' },
+];
 
 const server = createServer();
 await new Promise((resolve) => server.listen(PORT, '127.0.0.1', resolve));
@@ -22,10 +20,10 @@ await new Promise((resolve) => server.listen(PORT, '127.0.0.1', resolve));
 const browser = await chromium.launch();
 let total = 0;
 
-async function audit(label, width, height, prepare) {
+async function audit(label, urlPath, width, height, prepare) {
   const context = await browser.newContext({ viewport: { width, height } });
   const page = await context.newPage();
-  await page.goto(`http://127.0.0.1:${PORT}/`, { waitUntil: 'load' });
+  await page.goto(`http://127.0.0.1:${PORT}${urlPath}`, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
   if (prepare) await prepare(page);
 
@@ -41,15 +39,17 @@ async function audit(label, width, height, prepare) {
   await context.close();
 }
 
-await audit('Desktop, default', 1440, 900);
-await audit('Mobile, default', 390, 844);
+for (const p of PAGES) {
+  await audit(`${p.name}, desktop`, p.path, 1440, 900);
+  await audit(`${p.name}, mobile`, p.path, 390, 844);
+}
 
-await audit('Mobile, navigation open', 390, 844, async (page) => {
+await audit('Contact, mobile nav open', '/contact.html', 390, 844, async (page) => {
   await page.click('#nav-toggle');
   await page.waitForTimeout(400);
 });
 
-await audit('Desktop, form in error state', 1440, 900, async (page) => {
+await audit('Contact, form error state', '/contact.html', 1440, 900, async (page) => {
   await page.locator('#enquiry-form button[type="submit"]').scrollIntoViewIfNeeded();
   await page.click('#enquiry-form button[type="submit"]');
   await page.waitForTimeout(300);

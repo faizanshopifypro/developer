@@ -1,0 +1,19 @@
+{
+  "name": "rikandre-media-homepage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rikandre Media homepage — static HTML/CSS/JS, Aruba photographer.",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "fetch:images": "node tools/fetch-images.mjs",
+    "pull:photos": "node tools/pull-photos.mjs",
+    "qa:a11y": "node tools/a11y-audit.mjs",
+    "qa:shots": "node tools/pdf-shots.mjs",
+    "verify": "npm run qa:a11y && npm run qa:shots"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "playwright": "^1.49.1"
+  }
+}

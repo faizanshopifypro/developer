@@ -6,8 +6,9 @@
   "scripts": {
     "serve": "node tools/serve.mjs",
     "qa:shots": "node tools/responsive-shots.mjs",
+    "qa:pdf": "node tools/pdf-shots.mjs",
     "qa:a11y": "node tools/a11y-audit.mjs",
-    "verify": "npm run qa:a11y && npm run qa:shots"
+    "verify": "npm run qa:a11y && npm run qa:pdf"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.1",

@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css">
 <link rel="stylesheet" href="assets/css/sections.css">
+<link rel="stylesheet" href="assets/css/pages.css">
 
 <script type="application/ld+json">
 {
@@ -64,8 +65,7 @@
 <header class="header" id="site-header" data-scrolled="false">
   <div class="container header__inner">
 
-    <!-- Temporary typographic brand treatment: no logo file has been supplied. -->
-    <a class="brand" href="#top" aria-label="AP Accountax Ltd — Easy Affordable Accounting, Home">
+    <a class="brand" href="index.html" aria-label="AP Accountax Ltd — Easy Affordable Accounting, Home">
       <img
         class="brand__logo brand__logo--on-light"
         src="assets/img/logo-160.png"
@@ -86,15 +86,15 @@
 
     <nav class="header__nav" aria-label="Primary">
       <ul>
-        <li><a class="nav-link" href="#top" data-nav-target="top">Home</a></li>
-        <li><a class="nav-link" href="#approach" data-nav-target="approach">About</a></li>
-        <li><a class="nav-link" href="#services" data-nav-target="services">Services</a></li>
-        <li><a class="nav-link" href="#contact" data-nav-target="contact">Contact</a></li>
+        <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </nav>
 
     <div class="header__actions">
-      <a class="btn" href="#contact">Book a consultation</a>
+      <a class="btn" href="contact.html">Book a consultation</a>
     </div>
 
     <button class="nav-toggle" type="button" id="nav-toggle"
@@ -111,14 +111,14 @@
   <div aria-hidden="true"></div>
   <div class="container mobile-nav__body">
     <ul class="mobile-nav__list">
-      <li><a href="#top"><span class="mobile-nav__num" aria-hidden="true">01</span> Home</a></li>
-      <li><a href="#approach"><span class="mobile-nav__num" aria-hidden="true">02</span> About</a></li>
-      <li><a href="#services"><span class="mobile-nav__num" aria-hidden="true">03</span> Services</a></li>
-      <li><a href="#contact"><span class="mobile-nav__num" aria-hidden="true">04</span> Contact</a></li>
+      <li><a href="index.html" aria-current="page"><span class="mobile-nav__num" aria-hidden="true">01</span> Home</a></li>
+      <li><a href="about.html"><span class="mobile-nav__num" aria-hidden="true">02</span> About</a></li>
+      <li><a href="services.html"><span class="mobile-nav__num" aria-hidden="true">03</span> Services</a></li>
+      <li><a href="contact.html"><span class="mobile-nav__num" aria-hidden="true">04</span> Contact</a></li>
     </ul>
 
     <div class="mobile-nav__foot">
-      <a class="btn btn--on-dark btn--block" href="#contact">Book a consultation</a>
+      <a class="btn btn--on-dark btn--block" href="contact.html">Book a consultation</a>
       <div class="mobile-nav__contact">
         <a href="tel:+442085524323">+44&nbsp;20&nbsp;8552&nbsp;4323</a>
         <a href="mailto:contact@apaccountax.co.uk">contact@apaccountax.co.uk</a>
@@ -147,8 +147,8 @@
           </p>
 
           <div class="hero__actions">
-            <a class="btn btn--on-dark" href="#contact">Get in touch</a>
-            <a class="btn btn--ghost-on-dark" href="#services">Explore our services</a>
+            <a class="btn btn--on-dark" href="contact.html">Get in touch</a>
+            <a class="btn btn--ghost-on-dark" href="services.html">Explore our services</a>
           </div>
         </div>
 
@@ -246,8 +246,8 @@
             Proposed service list. To be confirmed by AP Accountax before publication.
           </p>
 
-          <a class="link-arrow" href="#contact">
-            <span class="link-arrow__text">Discuss which services you need</span>
+          <a class="link-arrow" href="services.html">
+            <span class="link-arrow__text">View all services</span>
             <svg width="18" height="10" viewBox="0 0 18 10" fill="none" aria-hidden="true">
               <path d="M1 5h15M12 1l4 4-4 4" stroke="currentColor" stroke-width="1.4"
                     stroke-linecap="round" stroke-linejoin="round"/>
@@ -556,7 +556,7 @@
     <div class="container">
       <div class="cta__grid">
 
-        <div class="cta__body">
+          <div class="cta__body">
           <p class="eyebrow"><span class="eyebrow__num">07</span> Get in touch</p>
 
           <h2 id="cta-title">Let's talk about your accounts.</h2>
@@ -574,6 +574,10 @@
             <div>
               <dt>Email us</dt>
               <dd><a href="mailto:contact@apaccountax.co.uk">contact@apaccountax.co.uk</a></dd>
+            </div>
+            <div>
+              <dt>Full contact page</dt>
+              <dd><a href="contact.html">Go to Contact</a></dd>
             </div>
           </dl>
         </div>
@@ -661,7 +665,7 @@
     <div class="footer__grid">
 
       <div class="footer__col">
-        <a class="brand" href="#top" aria-label="AP Accountax Ltd — Easy Affordable Accounting, Home">
+        <a class="brand" href="index.html" aria-label="AP Accountax Ltd — Easy Affordable Accounting, Home">
           <img
             class="brand__logo brand__logo--on-dark"
             src="assets/img/logo-on-dark-160.png"
@@ -680,11 +684,10 @@
       <div class="footer__col">
         <h2>Navigate</h2>
         <ul class="footer__list">
-          <li><a href="#top">Home</a></li>
-          <li><a href="#approach">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#process">Getting started</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
 

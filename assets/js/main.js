@@ -13,7 +13,7 @@
 
   (function headerSurface() {
     const header = document.getElementById('site-header');
-    const hero = document.querySelector('.hero');
+    const hero = document.querySelector('.hero, .page-hero');
     if (!header || !hero) return;
 
     let queued = false;
@@ -117,6 +117,8 @@
      Tells the user where they are by marking the matching nav link. */
 
   (function currentSection() {
+    // Only used on the homepage overview, where section anchors still exist.
+    // Dedicated pages set aria-current="page" in the HTML instead.
     const links = Array.from(document.querySelectorAll('[data-nav-target]'));
     if (!links.length || !('IntersectionObserver' in window)) return;
 
