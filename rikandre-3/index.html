@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a23">
+  <meta name="description" content="Relaxed, candid photography in Aruba by Rikandre Media. Couples, family, proposal and wedding photography with a local photographer who knows the island.">
+  <title>Rikandre Media — Aruba, honestly remembered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Rikandre Media home">
+        <img src="assets/rikandre-logo.png" alt="" width="44" height="44">
+        <span class="brand-name">Rikandre <i>Media</i></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">Meet Rik</a>
+        <a href="#stories">The stories</a>
+        <a href="#experience">The experience</a>
+        <a class="nav-book" href="#contact">Check your date <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Featured Aruba story">
+      <img class="hero-photo is-active" id="hero-photo" src="assets/hero-eagle-beach.webp" alt="A couple holding hands as the sun sets over Aruba" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span><span id="hero-kicker">Aruba, in its own light</span></p>
+          <h1 id="hero-title">Your story,<br><em>in its own<br>light.</em></h1>
+          <p class="hero-copy" id="hero-copy">Honest photographs for the moments you came all this way to remember.</p>
+          <div class="hero-actions">
+            <a class="button button-sand" href="#contact">Plan your session <span aria-hidden="true">↗</span></a>
+            <a class="play-link" href="#stories"><span class="play-mark" aria-hidden="true">↘</span> Explore the stories</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-progress" aria-live="polite"><span id="hero-current">01</span><span class="progress-line"></span><span id="hero-total">03</span></div>
+        <div class="hero-story-tabs" role="group" aria-label="Choose a featured story">
+          <button class="story-tab is-current" type="button" data-story="0" aria-pressed="true"><span>01</span> The yes</button>
+          <button class="story-tab" type="button" data-story="1" aria-pressed="false"><span>02</span> Island days</button>
+          <button class="story-tab" type="button" data-story="2" aria-pressed="false"><span>03</span> I do</button>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#intro"><span>Scroll to feel it</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="intro section-pad" id="intro">
+      <div class="intro-ornament" aria-hidden="true">R</div>
+      <div class="intro-side">
+        <p class="intro-label eyebrow"><span class="eyebrow-rule"></span><span>A little more you. A little less posing.</span></p>
+        <h2>Aruba is the backdrop.<br><em>Your story comes first.</em></h2>
+      </div>
+      <div class="intro-body">
+        <p>I’m Rik, a photographer based right here in Aruba. I make photographs for couples, families and wedding days that feel like the people in them—easy, honest, and full of life.</p>
+        <p>I’ll guide you when you need it, then give the moment room to happen. No stiff poses. No pressure to perform. Just good company, beautiful light, and memories that still feel like you.</p>
+        <a class="text-link" href="#about">A little about Rik <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="about-image"><img src="assets/rik-portrait.webp" alt="Rik, photographer at Rikandre Media, holding his camera" loading="lazy"><span class="about-image-tag">Your photographer<br>&amp; local Aruba guide</span></div>
+      <div class="about-copy"><p class="eyebrow"><span class="eyebrow-rule"></span> The person behind the camera</p><h2>Hi, I’m <em>Rik.</em></h2><p class="about-lede">Your photographer, and local Aruba guide.</p><p>I live and work on this island, so I know how the light moves, where the breeze catches, and when the beach feels just right. More than that, I care about making this a good part of your trip—not another thing to worry about.</p><p>Come as you are. I’ll help with the rest.</p><a class="button button-dark" href="#contact">Let’s make something to remember <span aria-hidden="true">↗</span></a><span class="signature">Rikandre</span></div>
+    </section>
+
+    <section class="stories section-pad" id="stories">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-rule"></span> A few days, kept forever</p><h2>Stories from <em>the island.</em></h2></div>
+        <p class="heading-note">The wind, the salt air, the happy tears.<br>Take a look around.</p>
+      </div>
+      <div class="filmstrip-frame">
+        <div class="filmstrip-controls">
+          <span class="eyebrow">Selected moments</span>
+          <div class="slider-buttons">
+            <button class="circle-button" id="work-prev" type="button" aria-label="Show previous photographs">←</button>
+            <button class="circle-button" id="work-next" type="button" aria-label="Show next photographs">→</button>
+            <span class="slide-count" id="work-count" aria-live="polite">01 <b>/</b> 05</span>
+          </div>
+        </div>
+        <div class="filmstrip" id="filmstrip" tabindex="0" role="region" aria-label="Selected photography. Use left and right arrow keys to browse">
+          <button class="work-card" type="button" data-full="assets/proposal.webp" data-caption="A proposal on the beach">
+            <img src="assets/proposal.webp" alt="A couple sharing a proposal on an Aruba beach" loading="lazy"><span class="work-caption"><span>01 / The big yes</span><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="work-card" type="button" data-full="assets/couples-family.webp" data-caption="A quiet walk by the water">
+            <img src="assets/couples-family.webp" alt="A couple walking together beside the sea" loading="lazy"><span class="work-caption"><span>02 / The slow-down</span><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="work-card" type="button" data-full="assets/wedding-beach.webp" data-caption="A wedding day by the water">
+            <img src="assets/wedding-beach.webp" alt="A newly married couple embracing beneath a flower arch on the beach" loading="lazy"><span class="work-caption"><span>03 / The I do</span><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="work-card" type="button" data-full="assets/manchebo-beach.webp" data-caption="Family together on the shore">
+            <img src="assets/manchebo-beach.webp" alt="A family gathered together on an Aruba beach" loading="lazy"><span class="work-caption"><span>04 / All together</span><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="work-card" type="button" data-full="assets/hero-eagle-beach.webp" data-caption="The last light at Eagle Beach">
+            <img src="assets/hero-eagle-beach.webp" alt="A couple watching the sunset on Eagle Beach" loading="lazy"><span class="work-caption"><span>05 / Last light</span><i aria-hidden="true">↗</i></span>
+          </button>
+        </div>
+        <p class="drag-hint"><span aria-hidden="true">↔</span> Drag or swipe to see more</p>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="experience">
+      <div class="section-heading services-heading">
+        <div><p class="eyebrow"><span class="eyebrow-rule"></span> Different days. Same easy feeling.</p><h2>Find your <em>kind of story.</em></h2></div>
+        <p class="heading-note">Whether it’s just the two of you or everyone you love, I’ll help make it feel effortless.</p>
+      </div>
+      <div class="service-layout">
+        <div class="service-list" role="tablist" aria-label="Photography services">
+          <button class="service-tab is-active" id="tab-couples" role="tab" aria-selected="true" aria-controls="service-panel" type="button" data-service="couples"><span class="service-number">1</span><span class="service-name">Couples &amp; Family</span><span class="service-arrow" aria-hidden="true">↗</span></button>
+          <button class="service-tab" id="tab-weddings" role="tab" aria-selected="false" aria-controls="service-panel" type="button" data-service="weddings" tabindex="-1"><span class="service-number">2</span><span class="service-name">Weddings</span><span class="service-arrow" aria-hidden="true">↗</span></button>
+          <button class="service-tab" id="tab-proposals" role="tab" aria-selected="false" aria-controls="service-panel" type="button" data-service="proposals" tabindex="-1"><span class="service-number">3</span><span class="service-name">Proposals</span><span class="service-arrow" aria-hidden="true">↗</span></button>
+          <button class="service-tab" id="tab-video" role="tab" aria-selected="false" aria-controls="service-panel" type="button" data-service="video" tabindex="-1"><span class="service-number">4</span><span class="service-name">Videography</span><span class="service-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <article class="service-panel" id="service-panel" role="tabpanel" aria-labelledby="tab-couples" tabindex="0">
+          <div class="service-image-wrap"><img id="service-image" src="assets/couples-family.webp" alt="Couple enjoying a relaxed beach session in Aruba" loading="lazy"><video id="service-video" controls playsinline preload="none" poster="assets/videography-poster.webp" hidden aria-label="Proposal film by Rikandre Media"><source src="assets/proposal-film.mp4" type="video/mp4"></video><span class="image-stamp">Made<br>to feel<br><em>like you</em></span></div>
+          <div class="service-copy"><div class="service-meta"><span id="service-type">Couples &amp; Family</span><span id="service-price">Packages from $300</span></div><h3 id="service-title">Keep the day<br><em>feeling like you.</em></h3><p id="service-description">Beach sessions for couples, families and anniversaries. I’ll help you choose a spot like Eagle Beach, Arashi or Boca Catalina, catch the best light, and keep things easy for everyone—including the little ones. Your photos are edited in true-to-life colors.</p><a class="text-link" id="service-link" href="#contact">Tell me what you’re dreaming up <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="island section-pad" id="locations">
+      <div class="island-copy"><p class="eyebrow"><span class="eyebrow-rule"></span> A local knows the light</p><h2>Let the island<br><em>set the scene.</em></h2><p>Aruba’s beaches each have their own little personality. I’ll help you choose a place that suits your day, then time it for the light, the breeze and a little breathing room.</p>
+        <ul class="location-list" aria-label="Photography locations in Aruba"><li><span>01</span> Eagle Beach</li><li><span>02</span> Arashi Beach</li><li><span>03</span> Boca Catalina</li><li><span>04</span> Tres Trapi</li><li><span>05</span> Aruba sand dunes</li></ul>
+      </div>
+      <figure class="island-photo"><img src="assets/eagle-beach.webp" alt="Soft waves reaching the shore at sunset on an Aruba beach" loading="lazy"><figcaption><span>Eagle Beach, Aruba</span><span>At your own pace</span></figcaption><span class="photo-note">A little<br>island magic <b>✳</b></span></figure>
+    </section>
+
+    <section class="receive section-pad">
+      <div class="receive-intro"><p class="eyebrow"><span class="eyebrow-rule"></span> Easy from the first hello</p><h2>All you need<br>to do is <em>be here.</em></h2><p>From the first message to the finished gallery, I’ll make the whole thing feel simple.</p><a class="text-link" href="#contact">Tell me your plans <span aria-hidden="true">↗</span></a></div>
+      <div class="receive-steps">
+        <article class="receive-step"><span>01</span><div><h3>Tell me your plans</h3><p>Share what you’re celebrating, when you’ll be in Aruba and what you have in mind.</p></div></article>
+        <article class="receive-step"><span>02</span><div><h3>We’ll find your place</h3><p>I’ll help with the location and timing, so you can relax and look forward to it.</p></div></article>
+        <article class="receive-step"><span>03</span><div><h3>Be in the moment</h3><p>I’ll guide you naturally when it helps, and let the real moments happen when it doesn’t.</p></div></article>
+        <article class="receive-step"><span>04</span><div><h3>Your memories, ready to share</h3><p>Enjoy professionally edited images in true-to-life colors, delivered in high resolution through your private online gallery—easy to download and share.</p></div></article>
+      </div>
+    </section>
+
+    <section class="why section-pad">
+      <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span> A good day makes good photographs</p><h2>Why it feels different <em>with a local.</em></h2></div><p class="heading-note">Good photographs start with feeling comfortable. The rest is a little island know-how.</p></div>
+      <div class="why-grid"><article class="why-card"><span class="why-icon" aria-hidden="true">✳</span><h3>I know this island</h3><p>Best beaches, changing light and the spots that work when the wind picks up—I’m right here in Aruba.</p></article><article class="why-card"><span class="why-icon" aria-hidden="true">↟</span><h3>Guidance, never pressure</h3><p>I’ll offer natural direction when you need it, then step back so your real moments can happen.</p></article><article class="why-card"><span class="why-icon" aria-hidden="true">☼</span><h3>Made for golden hour</h3><p>That warm Aruba light is worth catching. I’ll help choose the timing and location for your session.</p></article><article class="why-card"><span class="why-icon" aria-hidden="true">♡</span><h3>Your day, your way</h3><p>Relaxed, fun and shaped around your comfort and vision—so the photographs still feel like you.</p></article></div>
+    </section>
+
+    <section class="reviews section-pad" id="reviews">
+      <div class="review-top"><p class="eyebrow"><span class="eyebrow-rule"></span> Kind words from the other side of the camera</p><div class="review-controls"><button class="circle-button circle-light" id="review-prev" type="button" aria-label="Previous review">←</button><button class="circle-button circle-light" id="review-next" type="button" aria-label="Next review">→</button></div></div>
+      <div class="review-slider" aria-live="polite" aria-atomic="true"><div class="quote-mark" aria-hidden="true">“</div><blockquote id="review-quote">Truly amazing to work with. Highly recommend to anyone traveling to Aruba for engagement or wedding pictures. Thank you!!!</blockquote><p class="review-author" id="review-author">D’Angelo Tines</p></div>
+      <div class="review-bottom"><div class="review-dots" role="group" aria-label="Choose a client review"><button class="review-dot is-active" type="button" data-review="0" aria-label="Review 1" aria-pressed="true"></button><button class="review-dot" type="button" data-review="1" aria-label="Review 2" aria-pressed="false"></button><button class="review-dot" type="button" data-review="2" aria-label="Review 3" aria-pressed="false"></button></div><span id="review-count">01 <b>/</b> 03</span></div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="faq-intro"><p class="eyebrow"><span class="eyebrow-rule"></span> Before we say hello</p><h2>A few things<br>you might <em>wonder.</em></h2><p>Still have a question? Send me a note and we’ll figure it out together.</p><a class="text-link" href="#contact">Ask Rik directly <span aria-hidden="true">↗</span></a></div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>What types of sessions do you offer?<span aria-hidden="true"></span></summary><p>I specialize in family, couples, engagements, and proposal photography across Aruba. If you’re planning a wedding, I also have a dedicated wedding photography site with full packages and details.</p></details>
+        <details class="faq-item"><summary>What should we wear?<span aria-hidden="true"></span></summary><p>Choose outfits with matching or complementary colors and light, breathable fabrics—they look great in Aruba’s sun and ocean breeze. Comfortable pieces like flowy dresses, linen shirts, and shorts photograph beautifully and let you move naturally during the session.</p></details>
+        <details class="faq-item"><summary>How do we book a session?<span aria-hidden="true"></span></summary><p>Send an inquiry through the contact form with your preferred date.</p></details>
+        <details class="faq-item"><summary>How soon do we receive our photos?<span aria-hidden="true"></span></summary><p>You’ll receive your full online gallery within 1 week. If you need photos sooner for announcements or social media, rush options are available.</p></details>
+        <details class="faq-item"><summary>Do you help with posing?<span aria-hidden="true"></span></summary><p>Absolutely. I direct you through natural, flattering poses while keeping the session relaxed and fun.</p></details>
+        <details class="faq-item"><summary>Can we bring props or personal items?<span aria-hidden="true"></span></summary><p>Of course. Items like blankets, hats, small signs, or engagement rings add personality. If you’re unsure, I can help you choose what works best.</p></details>
+        <details class="faq-item"><summary>How do you handle windy weather?<span aria-hidden="true"></span></summary><p>Aruba is naturally breezy. I guide you to locations and angles that work well with the wind, and I factor it into posing for natural, dynamic images.</p></details>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-heading"><p class="eyebrow"><span class="eyebrow-rule"></span> Your Aruba story starts here</p><h2>Tell me what<br>you’re <em>dreaming up.</em></h2><p>Have a date in mind? Send me a little hello. I’ll get back to you personally to talk through your plans.</p>
+        <div class="contact-details"><a href="mailto:rikandre.media@gmail.com">rikandre.media@gmail.com <span aria-hidden="true">↗</span></a><a href="tel:+2975634400">+297 563 4400 <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://www.instagram.com/rikandre_/" target="_blank" rel="noopener noreferrer" aria-label="Rikandre Media on Instagram">Instagram ↗</a><a href="https://www.facebook.com/people/Rikandre/61575280752108/" target="_blank" rel="noopener noreferrer" aria-label="Rikandre Media on Facebook">Facebook ↗</a></div></div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <p class="form-intro">A few little details</p>
+        <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="First and last name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="event-type">What are we celebrating?</label><select id="event-type" name="event" required><option value="" selected disabled>Choose your story</option><option>Couples &amp; Family</option><option>Wedding</option><option>Proposal</option><option>Videography</option><option>Something else</option></select>
+        <label for="date">When will you be in Aruba?</label><input id="date" name="date" type="text" placeholder="Your date or a rough idea">
+        <label for="message">The little details</label><textarea id="message" name="message" rows="3" placeholder="Dates, location, and whatever’s on your mind"></textarea>
+        <button class="button button-sand form-submit" type="submit">Send a little hello <span aria-hidden="true">↗</span></button>
+        <p class="form-note" id="form-note">This opens a pre-filled email in your mail app. You can review it and press send there.</p>
+        <p class="form-status" id="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a class="brand footer-brand" href="#top"><img src="assets/rikandre-logo.png" alt="" width="44" height="44"><span class="brand-name">Rikandre <i>Media</i></span></a><p>Honest, heartfelt photographs<br>from Aruba, with love.</p><a class="footer-top" href="#top">Back to the top ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Rikandre Media</span><nav aria-label="Footer navigation"><a href="#stories">Stories</a><a href="#experience">Experience</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav><div class="footer-socials"><a href="https://www.instagram.com/rikandre_/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/people/Rikandre/61575280752108/" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div><span>Made with care in Aruba <b>✳</b></span></div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photograph preview"><button class="lightbox-close" type="button" aria-label="Close photograph preview">×</button><img id="lightbox-image" src="" alt=""><p id="lightbox-caption"></p></dialog>
+</body>
+</html>
